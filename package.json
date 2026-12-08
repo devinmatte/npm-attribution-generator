@@ -8,6 +8,9 @@
     "taim": "^1.1.0",
     "yargs": "^18.0.0"
   },
+  "resolutions": {
+    "spdx-licenses/debug": "^4.3.1"
+  },
   "name": "npm-attribution-generator",
   "description": "utility to parse npm packages used in a project and generate an attribution file to include in your product",
   "version": "2.0.0",
